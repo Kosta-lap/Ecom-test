@@ -1,0 +1,48 @@
+@use "./variables" as vars;
+@use "./fonts";
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+*, ::before, ::after {
+    box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Roboto Condensed", sans-serif;
+  background-color: vars.$color-gray-1;
+}
+
+input,
+label,
+button {
+  font-family: inherit;
+  transition-duration: vars.$transition-duration;
+}
+
+button,
+label {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px dashed vars.$color-black;
+  outline-offset: 4px;
+  transition-duration: 0s !important;
+}
+
+.container {
+  width: 100%;
+  max-width: 1440px;
+  padding: 36px 120px;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 24px;
+}
