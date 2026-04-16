@@ -30,10 +30,9 @@ label {
   cursor: pointer;
 }
 
-:focus-visible {
-  outline: 2px dashed vars.$color-black;
-  outline-offset: 4px;
-  transition-duration: 0s !important;
+button {
+  outline: none;
+  border: none;
 }
 
 .container {
@@ -47,12 +46,4 @@ label {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
   gap: 24px;
-}
-
-.pagination__box {
-  grid-column: 5 / 9;
-  display: flex;
-  justify-content:center;
-  align-items: flex-end;
-  gap: 8px;
 }

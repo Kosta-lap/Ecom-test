@@ -11,7 +11,7 @@ const Card = (props) => {
             </div>
             <div className="card__body">
                 <h3 className="card__title">Смарт‑часы X100</h3>
-                <p className="card__desc">7490 ₽</p>
+                <p className="card__price">7490 ₽</p>
             </div>
         </div>
     );
