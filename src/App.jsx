@@ -1,5 +1,6 @@
 import Search from "./components/Search/Search";
 import Card from "./components/Card/Card";
+import Pagination from "./components/Pagination/Pagination";
 
 const App = () => {
   return (
@@ -18,6 +19,7 @@ const App = () => {
         <Card />
         <Card />
         <Card />
+        <Pagination />
       </div>
     </div>
   )

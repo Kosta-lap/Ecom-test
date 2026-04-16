@@ -6,8 +6,10 @@
   margin: 0;
 }
 
-*, ::before, ::after {
-    box-sizing: border-box;
+*,
+::before,
+::after {
+  box-sizing: border-box;
 }
 
 body {
@@ -45,4 +47,12 @@ label {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
   gap: 24px;
+}
+
+.pagination__box {
+  grid-column: 5 / 9;
+  display: flex;
+  justify-content:center;
+  align-items: flex-end;
+  gap: 8px;
 }

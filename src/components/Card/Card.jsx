@@ -1,4 +1,3 @@
-
 import img from "../../assets/placeholder_img.jpg"
 import "./Card.scss"
 
