@@ -1,0 +1,91 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "title": "Смарт‑часы X100",
+      "price": 7490,
+      "image": "https://static.insales-cdn.com/images/products/1/6995/892484435/Health-Watch-Pro5-Milan-Serebro.webp",
+      "description": "Водонепроницаемые, GPS, 7‑дневный аккумулятор"
+    },
+    {
+      "id": 2,
+      "title": "Беспроводные наушники AirSound Pro",
+      "price": 3990,
+      "category": "Аудио",
+      "image": "https://static.insales-cdn.com/images/products/1/6995/892484435/Health-Watch-Pro5-Milan-Serebro.webp",
+      "description": "Bluetooth 5.2, шумоподавление, до 20 часов работы"
+    },
+    {
+      "id": 3,
+      "title": "Портативная колонка Boom Mini",
+      "price": 2490,
+      "category": "Аудио",
+      "image": "https://static.insales-cdn.com/images/products/1/6995/892484435/Health-Watch-Pro5-Milan-Serebro.webp",
+      "description": "Компактная, защита от воды, мощный бас"
+    },
+    {
+      "id": 4,
+      "title": "Умная лампа SmartLight RGB",
+      "price": 1990,
+      "category": "Умный дом",
+      "image": "https://static.insales-cdn.com/images/products/1/6995/892484435/Health-Watch-Pro5-Milan-Serebro.webp",
+      "description": "Управление через приложение, 16 млн цветов"
+    },
+    {
+      "id": 5,
+      "title": "Внешний аккумулятор PowerMax 20000",
+      "price": 3290,
+      "category": "Аксессуары",
+      "image": "https://static.insales-cdn.com/images/products/1/6995/892484435/Health-Watch-Pro5-Milan-Serebro.webp",
+      "description": "20000 мАч, быстрая зарядка, 2 USB-порта"
+    },
+    {
+      "id": 6,
+      "title": "Мини-пылесос для клавиатуры CleanKey",
+      "price": 990,
+      "category": "Гаджеты",
+      "image": "https://static.insales-cdn.com/images/products/1/6995/892484435/Health-Watch-Pro5-Milan-Serebro.webp",
+      "description": "USB, компактный, для чистки техники"
+    },
+    {
+      "id": 7,
+      "title": "Подставка для телефона FlexStand",
+      "price": 690,
+      "category": "Аксессуары",
+      "image": "https://static.insales-cdn.com/images/products/1/6995/892484435/Health-Watch-Pro5-Milan-Serebro.webp",
+      "description": "Регулируемый угол, складная конструкция"
+    },
+    {
+      "id": 8,
+      "title": "Мини-камера PocketCam HD",
+      "price": 4590,
+      "category": "Фото",
+      "image": "https://static.insales-cdn.com/images/products/1/6995/892484435/Health-Watch-Pro5-Milan-Serebro.webp",
+      "description": "Компактная камера, HD-съёмка, карта памяти"
+    },
+    {
+      "id": 9,
+      "title": "LED-часы с подсветкой GlowTime",
+      "price": 1590,
+      "category": "Дом",
+      "image": "https://static.insales-cdn.com/images/products/1/6995/892484435/Health-Watch-Pro5-Milan-Serebro.webp",
+      "description": "Яркий дисплей, будильник, USB питание"
+    },
+    {
+      "id": 10,
+      "title": "Игровой геймпад GamePro USB",
+      "price": 2190,
+      "category": "Игры",
+      "image": "https://static.insales-cdn.com/images/products/1/6995/892484435/Health-Watch-Pro5-Milan-Serebro.webp",
+      "description": "12 кнопок, вибрация, совместимость с ПК"
+    },
+    {
+      "id": 11,
+      "title": "Проектор звездного неба StarSky",
+      "price": 2790,
+      "category": "Освещение",
+      "image": "https://static.insales-cdn.com/images/products/1/6995/892484435/Health-Watch-Pro5-Milan-Serebro.webp",
+      "description": "Ночник с эффектом галактики, пульт управления"
+    }
+  ]
+}
