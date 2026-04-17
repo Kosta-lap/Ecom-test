@@ -1,20 +1,20 @@
-import img from "../../assets/placeholder_img.jpg"
+import { memo } from "react";
 import "./Card.scss"
 
 const Card = (props) => {
-    // const { title, description } = props;
+    const { item, onClick } = props;
 
     return (
-        <div className="card">
+        <div className="card" onClick={() => onClick(item.id)}>
             <div className="card__img">
-                <img src={img} alt="" />
+                <img src={item.image} alt="" />
             </div>
             <div className="card__body">
-                <h3 className="card__title">Смарт‑часы X100</h3>
-                <p className="card__price">7490 ₽</p>
+                <h3 className="card__title">{item.title}</h3>
+                <p className="card__price">{item.price} ₽</p>
             </div>
         </div>
     );
 }
 
-export default Card;
+export default memo(Card);

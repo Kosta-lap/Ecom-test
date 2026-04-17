@@ -1,32 +1,45 @@
-import { useEffect, useRef } from "react";
-
-import img from "../../assets/placeholder_img.jpg"
+import { useEffect } from "react";
 import "./Modal.scss"
 
-const Modal = () => {
-    const ref = useRef(null);
-
-    const closeModal = () => {
-        ref.current?.close()
-    }
+const Modal = (props) => {
+    const { ref, selectedItem, isOpen, onClose } = props
 
     useEffect(() => {
-        if (ref.current && !ref.current.open) ref.current.showModal();
-        return () => ref.current?.close();
-    }, []);
+        if (isOpen) {
+            ref.current?.showModal();
+        } else {
+            ref.current?.close();
+        }
+    }, [isOpen]);
+
+    if (!selectedItem) {
+        return null;
+    };
 
     return (
-        <dialog ref={ref} className="modal">
+        <dialog
+            ref={ref}
+            className="modal"
+            onCancel={(e) => {
+                e.preventDefault();
+                onClose();
+            }}
+            onClick={(e) => {
+                if (e.target === e.currentTarget) {
+                    onClose();
+                }
+            }}
+        >
             <div className="modal__box">
                 <div className="modal__img">
-                    <img src={img} alt="" />
-                    <button className="modal__close" type="button" onClick={closeModal}></button>
+                    <img src={selectedItem.image} alt="" />
+                    <button className="modal__close" type="button" onClick={onClose}></button>
                 </div>
                 <div className="modal__body">
-                    <h3 className="modal__title">Смарт‑часы X100</h3>
-                    <p className="modal__desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae, pariatur.</p>
+                    <h3 className="modal__title">{selectedItem.title}</h3>
+                    <p className="modal__desc">{selectedItem.description}</p>
                     <div className="modal__pricing">
-                        <p className="modal__price">7490 ₽</p>
+                        <p className="modal__price">{selectedItem.price} ₽</p>
                         <button className="modal__button" type="button">Купить</button>
                     </div>
 
