@@ -4,6 +4,7 @@
       "id": 1,
       "title": "Смарт‑часы X100",
       "price": 7490,
+      "category": "Аксессуары",
       "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
       "description": "Водонепроницаемые, GPS, 7‑дневный аккумулятор"
     },
@@ -12,7 +13,7 @@
       "title": "Беспроводные наушники AirSound Pro",
       "price": 3990,
       "category": "Аудио",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/1200x/b9/bb/04/b9bb04a659b0867612193306e49fcf7b.jpg",
       "description": "Bluetooth 5.2, шумоподавление, до 20 часов работы"
     },
     {
@@ -20,7 +21,7 @@
       "title": "Портативная колонка Boom Mini",
       "price": 2490,
       "category": "Аудио",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/736x/b8/fc/c8/b8fcc8a171d01aec22385c24ff43a07b.jpg",
       "description": "Компактная, защита от воды, мощный бас"
     },
     {
@@ -28,7 +29,7 @@
       "title": "Умная лампа SmartLight RGB",
       "price": 1990,
       "category": "Умный дом",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/736x/ba/13/f8/ba13f85ac7a049c7861d3b80e2c4218f.jpg",
       "description": "Управление через приложение, 16 млн цветов"
     },
     {
@@ -36,7 +37,7 @@
       "title": "Внешний аккумулятор PowerMax 20000",
       "price": 3290,
       "category": "Аксессуары",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/736x/b3/a1/3b/b3a13bb441efa3033011d19c701bf2f5.jpg",
       "description": "20000 мАч, быстрая зарядка, 2 USB-порта"
     },
     {
@@ -44,7 +45,7 @@
       "title": "Мини-пылесос для клавиатуры CleanKey",
       "price": 990,
       "category": "Гаджеты",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/736x/55/9f/f9/559ff9d3a9b4bc75be86a6eadbf4b2aa.jpg",
       "description": "USB, компактный, для чистки техники"
     },
     {
@@ -52,7 +53,7 @@
       "title": "Подставка для телефона FlexStand",
       "price": 690,
       "category": "Аксессуары",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/736x/b5/d5/09/b5d5090309cda3de2325690e5fc72a8f.jpg",
       "description": "Регулируемый угол, складная конструкция"
     },
     {
@@ -60,7 +61,7 @@
       "title": "Мини-камера PocketCam HD",
       "price": 4590,
       "category": "Фото",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/1200x/ed/d7/56/edd756a4ce5302a9570fbf2f3177d774.jpg",
       "description": "Компактная камера, HD-съёмка, карта памяти"
     },
     {
@@ -68,7 +69,7 @@
       "title": "LED-часы с подсветкой GlowTime",
       "price": 1590,
       "category": "Дом",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/736x/56/fc/60/56fc608144b89f419e57234f1549a4b8.jpg",
       "description": "Яркий дисплей, будильник, USB питание"
     },
     {
@@ -76,7 +77,7 @@
       "title": "Игровой геймпад GamePro USB",
       "price": 2190,
       "category": "Игры",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/736x/6a/9f/d8/6a9fd8e8523e4b94e4f02c074ac36909.jpg",
       "description": "12 кнопок, вибрация, совместимость с ПК"
     },
     {
@@ -84,7 +85,7 @@
       "title": "Проектор звездного неба StarSky",
       "price": 2790,
       "category": "Освещение",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/736x/d6/60/41/d660410b4f44b04ba285bae58c62b258.jpg",
       "description": "Ночник с эффектом галактики, пульт управления"
     },
     {
@@ -92,7 +93,7 @@
       "title": "Фитнес-браслет FitTrack Lite",
       "price": 1990,
       "category": "Гаджеты",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/1200x/d5/22/6a/d5226a649dde2e97c3796c42a15c76ac.jpg",
       "description": "Шагомер, пульсометр, уведомления"
     },
     {
@@ -100,7 +101,7 @@
       "title": "Беспроводная зарядка FastCharge Pad",
       "price": 1490,
       "category": "Аксессуары",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/736x/bd/1b/11/bd1b11d052c0b8ad62b2572534acca82.jpg",
       "description": "Qi-совместимость, быстрая зарядка"
     },
     {
@@ -108,7 +109,7 @@
       "title": "Умная розетка SmartPlug WiFi",
       "price": 1290,
       "category": "Умный дом",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/736x/18/b4/cb/18b4cb12435ce51d5682b59db6cfb0dd.jpg",
       "description": "Удаленное управление, таймер"
     },
     {
@@ -116,7 +117,7 @@
       "title": "Веб-камера HD StreamCam",
       "price": 2690,
       "category": "Фото",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/736x/2b/a3/79/2ba3793f95c539e8c34ef7892ae49758.jpg",
       "description": "Full HD, встроенный микрофон"
     },
     {
@@ -124,7 +125,7 @@
       "title": "Игровая мышь CyberMouse RGB",
       "price": 1890,
       "category": "Игры",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/1200x/03/85/84/03858491db3f40ef826ebf61509eef85.jpg",
       "description": "RGB-подсветка, 6 кнопок, DPI настройка"
     },
     {
@@ -132,7 +133,7 @@
       "title": "Клавиатура SlimKeys Wireless",
       "price": 2990,
       "category": "Гаджеты",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/1200x/39/57/7c/39577ca9f8b35b1e2a31e29731be3d43.jpg",
       "description": "Беспроводная, тонкий корпус"
     },
     {
@@ -140,7 +141,7 @@
       "title": "Мини-вентилятор AirCool USB",
       "price": 890,
       "category": "Дом",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/736x/c8/bc/79/c8bc79bf93b9810a79d51ceb3c75d015.jpg",
       "description": "Портативный, тихий, USB питание"
     },
     {
@@ -148,7 +149,7 @@
       "title": "Селфи-палка SelfiePro Max",
       "price": 990,
       "category": "Аксессуары",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/736x/f2/b3/aa/f2b3aa71da718c29ae6e5de0bfcb0e7f.jpg",
       "description": "Bluetooth-кнопка, складная"
     },
     {
@@ -156,7 +157,7 @@
       "title": "Рюкзак для ноутбука TechPack",
       "price": 3490,
       "category": "Аксессуары",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/736x/91/41/d7/9141d722616c07ffdb19f9ee6edc033d.jpg",
       "description": "Влагозащита, USB-порт"
     },
     {
@@ -164,31 +165,31 @@
       "title": "Портативный SSD DriveGo 512GB",
       "price": 5990,
       "category": "Гаджеты",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/1200x/6a/74/f7/6a74f7e8d2bfbde5b7226fbc0186f08c.jpg",
       "description": "Высокая скорость, USB-C"
     },
     {
       "id": 22,
-      "title": "Bluetooth-адаптер AutoLink",
+      "title": "Светодиодная лента RGB FlexGlow 3м",
       "price": 1190,
-      "category": "Аксессуары",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
-      "description": "Для авто, hands-free"
+      "category": "Освещение",
+      "image": "https://i.pinimg.com/736x/84/5b/c0/845bc0b0e84a6f48eeebfa4346f5c2b7.jpg",
+      "description": "16 млн цветов, управление с телефона, таймер"
     },
     {
       "id": 23,
-      "title": "Умный термометр SmartTemp",
+      "title": "Ночник MoonLight Touch",
       "price": 1590,
-      "category": "Умный дом",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
-      "description": "Мониторинг температуры через приложение"
+      "category": "Освещение",
+      "image": "https://i.pinimg.com/736x/3b/e9/24/3be924106ba1ccf34f77d1fa22fa6fe6.jpg",
+      "description": "Сенсорное включение, тёплый и холодный свет"
     },
     {
       "id": 24,
       "title": "Настольная LED-лампа BrightDesk",
       "price": 2190,
       "category": "Освещение",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/1200x/86/36/92/8636922505eeb62a0ce12a1683a29589.jpg",
       "description": "Регулировка яркости, сенсорное управление"
     },
     {
@@ -196,7 +197,7 @@
       "title": "Мини-увлажнитель AirMist",
       "price": 1790,
       "category": "Дом",
-      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "image": "https://i.pinimg.com/736x/5a/37/00/5a37008b266686e86174494a37f6e02e.jpg",
       "description": "Компактный, тихий, USB питание"
     }
   ]

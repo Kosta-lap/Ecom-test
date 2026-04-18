@@ -1,9 +1,11 @@
 @use "styles/variables" as vars;
 
 .pagination {
-    grid-column: 5 / 9;
+    grid-column: 1 / -1;
     display: flex;
     justify-content: center;
-    align-items: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
     gap: 8px;
+    margin-top: 8px;
 }

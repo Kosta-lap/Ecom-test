@@ -36,9 +36,9 @@ button {
 }
 
 .container {
-  width: 100%;
-  max-width: 1440px;
-  padding: 36px 120px;
+  width: min(100%, 1440px);
+  padding-inline: clamp(16px, 4vw, 120px);
+  padding-block: clamp(16px, 3vw, 36px);
   margin: 0 auto;
 }
 
@@ -51,12 +51,12 @@ button {
 .error-msg,
 .loading-msg,
 .empty-msg {
-  grid-column: span 12;
+  grid-column: 1 / -1;
   text-align: center;
   padding: 24px;
   font-size: 18px;
 }
 
-.error-msg{
+.error-msg {
   color: red;
 }

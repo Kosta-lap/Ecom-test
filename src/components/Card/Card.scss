@@ -40,7 +40,7 @@
 .card__img {
     position: relative;
     z-index: 2;
-    height: 200px;
+    aspect-ratio: 1/1;
     overflow: hidden;
 
     img {
@@ -78,4 +78,26 @@
     line-height: 20px;
     font-weight: 400;
     color: vars.$color-gray-4;
+}
+
+@media (max-width: 1100px) {
+    .card {
+        grid-column: span 4;
+    }
+}
+
+@media (max-width: 768px) {
+    .card {
+        grid-column: span 6;
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        grid-column: span 12;
+    }
+    .card__body {
+        gap: 12px;
+        padding: 12px;
+    }
 }

@@ -36,7 +36,10 @@ const Modal = (props) => {
                     <button className="modal__close" type="button" onClick={onClose}></button>
                 </div>
                 <div className="modal__body">
-                    <h3 className="modal__title">{selectedItem.title}</h3>
+                    <div className="title__box">
+                        <h3 className="modal__title">{selectedItem.title}</h3>
+                        <small className="modal_category">{selectedItem.category}</small>
+                    </div>
                     <p className="modal__desc">{selectedItem.description}</p>
                     <div className="modal__pricing">
                         <p className="modal__price">{selectedItem.price} ₽</p>

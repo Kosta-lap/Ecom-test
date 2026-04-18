@@ -17,7 +17,7 @@ const useItems = () => {
 
     useEffect(() => {
         const timeout = setTimeout(() => {
-            const key = `${searchQuery}|${currentPage}|${pageSize}`;
+            const key = `${searchQuery}|${currentPage}`;
             const cached = cacheRef.current[key];
 
             if (cached) {
@@ -47,7 +47,7 @@ const useItems = () => {
                 setIsError(true);
             }).finally(() => {
                 setIsLoading(false);
-            });;
+            });
         }, 300);
 
         return () => clearTimeout(timeout);

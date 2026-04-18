@@ -1,7 +1,7 @@
 @use "styles/variables" as vars;
 
 .modal {
-    width: min(92vw, 720px);
+    width: min(92vw, 620px);
     max-height: 90dvh;
 
     padding: 0;
@@ -34,7 +34,7 @@
 
 .modal__img {
     width: 100%;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 1 / 1;
     overflow: hidden;
 
     position: relative;
@@ -88,10 +88,36 @@
     background: vars.$color-white;
 }
 
+.title__box {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
 .modal__title {
     font-size: 20px;
     font-weight: 600;
     color: vars.$color-dark-1;
+}
+
+.modal_category {
+    display: inline-block;
+    padding: 4px 12px;
+    border: vars.$border;
+    border-radius: 5px;
+    color: vars.$color-gray-5;
+    border-color: vars.$color-dark-1;
+    transition: all 0.2s;
+
+    &:hover {
+        background: vars.$color-dark-1;
+        color: vars.$color-white;
+        transform: translateY(-1px);
+        box-shadow: 0 6px 14px -8px rgba(12, 12, 13, 0.45);
+    }
 }
 
 .modal__desc {
@@ -132,5 +158,31 @@
 
     &:active {
         transform: vars.$scale;
+    }
+}
+
+@media (max-width: 768px) {
+    .modal__body {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .modal__title {
+        font-size: 18px;
+    }
+
+    .modal__desc {
+        font-size: 14px;
+    }
+
+    .modal__pricing {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .modal__button {
+        width: 100%;
+        height: 42px;
     }
 }
