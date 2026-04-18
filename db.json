@@ -86,6 +86,118 @@
       "category": "Освещение",
       "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
       "description": "Ночник с эффектом галактики, пульт управления"
+    },
+    {
+      "id": 12,
+      "title": "Фитнес-браслет FitTrack Lite",
+      "price": 1990,
+      "category": "Гаджеты",
+      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "description": "Шагомер, пульсометр, уведомления"
+    },
+    {
+      "id": 13,
+      "title": "Беспроводная зарядка FastCharge Pad",
+      "price": 1490,
+      "category": "Аксессуары",
+      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "description": "Qi-совместимость, быстрая зарядка"
+    },
+    {
+      "id": 14,
+      "title": "Умная розетка SmartPlug WiFi",
+      "price": 1290,
+      "category": "Умный дом",
+      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "description": "Удаленное управление, таймер"
+    },
+    {
+      "id": 15,
+      "title": "Веб-камера HD StreamCam",
+      "price": 2690,
+      "category": "Фото",
+      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "description": "Full HD, встроенный микрофон"
+    },
+    {
+      "id": 16,
+      "title": "Игровая мышь CyberMouse RGB",
+      "price": 1890,
+      "category": "Игры",
+      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "description": "RGB-подсветка, 6 кнопок, DPI настройка"
+    },
+    {
+      "id": 17,
+      "title": "Клавиатура SlimKeys Wireless",
+      "price": 2990,
+      "category": "Гаджеты",
+      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "description": "Беспроводная, тонкий корпус"
+    },
+    {
+      "id": 18,
+      "title": "Мини-вентилятор AirCool USB",
+      "price": 890,
+      "category": "Дом",
+      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "description": "Портативный, тихий, USB питание"
+    },
+    {
+      "id": 19,
+      "title": "Селфи-палка SelfiePro Max",
+      "price": 990,
+      "category": "Аксессуары",
+      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "description": "Bluetooth-кнопка, складная"
+    },
+    {
+      "id": 20,
+      "title": "Рюкзак для ноутбука TechPack",
+      "price": 3490,
+      "category": "Аксессуары",
+      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "description": "Влагозащита, USB-порт"
+    },
+    {
+      "id": 21,
+      "title": "Портативный SSD DriveGo 512GB",
+      "price": 5990,
+      "category": "Гаджеты",
+      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "description": "Высокая скорость, USB-C"
+    },
+    {
+      "id": 22,
+      "title": "Bluetooth-адаптер AutoLink",
+      "price": 1190,
+      "category": "Аксессуары",
+      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "description": "Для авто, hands-free"
+    },
+    {
+      "id": 23,
+      "title": "Умный термометр SmartTemp",
+      "price": 1590,
+      "category": "Умный дом",
+      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "description": "Мониторинг температуры через приложение"
+    },
+    {
+      "id": 24,
+      "title": "Настольная LED-лампа BrightDesk",
+      "price": 2190,
+      "category": "Освещение",
+      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "description": "Регулировка яркости, сенсорное управление"
+    },
+    {
+      "id": 25,
+      "title": "Мини-увлажнитель AirMist",
+      "price": 1790,
+      "category": "Дом",
+      "image": "https://i.pinimg.com/1200x/e3/9b/c7/e39bc7a45d7e3c44be20ca3041014144.jpg",
+      "description": "Компактный, тихий, USB питание"
     }
   ]
 }

@@ -5,11 +5,8 @@ const headers = {
 };
 
 const itemsApi = {
-  getAll: () => {
-    return fetch(URL).then((response) => response.json());
-  },
-  getByTitle: (title) => {
-    return fetch(`${URL}?title:contains=${encodeURIComponent(title)}`).then((response) => {
+  getItems: (page = 1, pageSize = 12, query = "") => {
+    return fetch(`${URL}?title:contains=${encodeURIComponent(query)}&_page=${page}&_per_page=${pageSize}`).then((response) => {
       return response.json();
     });
   },
