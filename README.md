@@ -1,16 +1,48 @@
-# React + Vite
+# Ecom-test
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Небольшое SPA на `React + Vite` с:
+- списком товаров,
+- поиском по названию,
+- пагинацией,
+- модальным окном с деталями товара.
 
-Currently, two official plugins are available:
+Данные берутся из `json-server` (`db.json`).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Требования
 
-## React Compiler
+- `Node.js` 18+ (рекомендуется 20+)
+- `npm`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Установка
 
-## Expanding the ESLint configuration
+```bash
+npm install
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Запуск в dev-режиме
+
+Нужно запустить **2 процесса** в разных терминалах.
+
+1. API (json-server):
+
+```bash
+npm run server
+```
+
+Сервер поднимется на:
+- `http://localhost:3001`
+
+2. Frontend (Vite):
+
+```bash
+npm run dev
+```
+
+Приложение будет доступно на:
+- `http://localhost:5173`
+
+## Сборка
+
+```bash
+npm run build
+```
